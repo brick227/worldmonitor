@@ -193,6 +193,7 @@ export const LAYER_SYNONYMS: Record<string, Array<keyof MapLayers>> = {
   trade: ['tradeRoutes', 'waterways'],
   cloud: ['cloudRegions', 'datacenters'],
   ai: ['datacenters'],
+  code: ['datacenters', 'startupHubs', 'techHQs'],
   startup: ['startupHubs', 'accelerators'],
   tech: ['techHQs', 'techEvents', 'startupHubs', 'cloudRegions', 'datacenters'],
   gps: ['gpsJamming'],

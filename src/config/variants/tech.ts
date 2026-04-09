@@ -147,6 +147,19 @@ export const FEEDS: Record<string, Feed[]> = {
     { name: 'Dev Events', url: rss('https://dev.events/rss.xml') },
   ],
 
+  // Open Source & Code
+  code: [
+    { name: 'GitHub Blog', url: rss('https://github.blog/feed/') },
+    { name: 'GitHub Trending', url: rss('https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml') },
+    { name: 'Show HN', url: rss('https://hnrss.org/show') },
+    { name: 'Dev.to', url: rss('https://dev.to/feed') },
+    { name: 'Lobsters', url: rss('https://lobste.rs/rss') },
+    { name: 'Changelog', url: rss('https://changelog.com/feed') },
+    { name: 'InfoQ', url: rss('https://feed.infoq.com/') },
+    { name: 'The New Stack', url: rss('https://thenewstack.io/feed/') },
+    { name: 'Open Source News', url: rss('https://news.google.com/rss/search?q="open+source"+project+release+OR+launch+when:3d&hl=en-US&gl=US&ceid=US:en') },
+  ],
+
   // Layoffs Tracker
   layoffs: [
     { name: 'Layoffs.fyi', url: rss('https://news.google.com/rss/search?q=tech+layoffs+when:7d&hl=en-US&gl=US&ceid=US:en') },
